@@ -24,7 +24,7 @@ void oops()
 	func my_func(some_local_state);
 	std::thread my_thread{my_func};
 	my_thread.detach();
-} // some_local_state but detached worker will be accessing it via reference 
+} // some_local_state destroyed but detached worker will be accessing it via reference 
   // potential dangling reference 
 
 int main() 
